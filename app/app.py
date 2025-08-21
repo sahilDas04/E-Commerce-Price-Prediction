@@ -16,7 +16,7 @@ with open(model_path, 'rb') as f:
 
 st.title('E-Commerce Price Prediction')
 
-average_session = st.number_input('Average Session Length')
+average_session = st.number_input('Spend Time On Single Session')
 time_app = st.number_input('Time On App')
 membership = st.number_input('Length Of Membership')
 
